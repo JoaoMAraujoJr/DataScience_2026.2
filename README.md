@@ -10,8 +10,8 @@ Este repositório reúne as atividades e os conteúdos desenvolvidos ao longo da
 
 ## Arquivos
 
-- [Aula 06 - Imputação e Normalização de Dados](./jupyters/Aula_06_Unidade_2.ipynb)
-- [Aula 07 - Estatística Inferencial](./jupyters/Aula_07_Unidade_2.ipynb)
-- [Aula 08 - Testes Paramétricos](./jupyters/Aula_08_Unidade_2.ipynb)
-- [Aula 10 - Regressão Linear](./jupyters/Aula_10_Unidade_2.ipynb)
-- [Aula 11 - Aprendizado não supervisionado](./jupyters/Aula_11_Unidade_2.ipynb)
+- [Aula 06 - Imputação e Normalização de Dados](./Unidade_02/exercicio_aula06.ipynb)
+- [Aula 07 - Estatística Inferencial](./Unidade_02/exercicio_aula07.ipynb)
+- [Aula 08 - Testes Paramétricos](./Unidade_02/exercicio_aula08.ipynb)
+- [Aula 10 - Regressão Linear](./Unidade_02/exercicio_aula10.ipynb)
+- [Aula 11 - Aprendizado não supervisionado](./Unidade_02/exercicio_aula11.ipynb)
